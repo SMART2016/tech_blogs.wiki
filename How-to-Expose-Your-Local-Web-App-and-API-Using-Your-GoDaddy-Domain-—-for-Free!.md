@@ -40,8 +40,8 @@ flowchart TD
     end
 
     Browser[User Browser] --> CF1 --> CF2
-    CF2 -->|https://myawesomeapp.com| TUNNEL --> LOCAL_APP
-    CF2 -->|https://api.myawesomeapp.com| TUNNEL --> LOCAL_API
+    CF2 -->|Frontend Endpoint myawesomeapp.com | TUNNEL --> LOCAL_APP
+    CF2 -->|Backend Endpoint api.myawesomeapp.com| TUNNEL --> LOCAL_API
     TUNNEL --> CF_AGENT
     CF_AGENT --> LOCAL_APP
     CF_AGENT --> LOCAL_API
