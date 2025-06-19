@@ -10,7 +10,7 @@ Thankfully, with **Cloudflare Tunnel**, you can expose both your local **fronten
 
 You have:
 
-* A Python backend API (e.g., Flask/FastAPI) running locally, say on `localhost:5000`
+* A Backend API running locally, say on `localhost:5000`
 * A frontend (e.g., React/Vite/HTML app) running locally on `localhost:3000`
 * A domain purchased on GoDaddy (e.g., `myawesomeapp.com`)
 * A dynamic IP (home internet) and **no** interest in port forwarding or using a cloud server
