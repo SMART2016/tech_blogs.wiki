@@ -2,7 +2,7 @@
 
 Ever wished you could share your locally running web app with others using your own custom domain? Whether you're demoing your product or testing a chatbot interface, exposing services running on your local machine — especially when you're on a dynamic home IP and don't want to mess with routers or DNS scripts — can be a pain.
 
-Thankfully, with **Cloudflare Tunnel**, you can expose both your local **frontend** and **backend API** to the internet using your **GoDaddy domain**, complete with **HTTPS**, **subdomain support**, and **no need for a static IP** or port forwarding. Best of all, it's **completely free**.
+Thankfully, with **Cloudflare Tunnel**, you can expose both your local **frontend** and **backend API** to the internet using your **GoDaddy domain** or any other custom domain you may be owning , complete with **HTTPS**, **subdomain support**, and **no need for a static IP** or port forwarding. Best of all, it's **completely free**.
 
 ---
 
